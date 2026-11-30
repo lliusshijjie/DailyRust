@@ -123,7 +123,7 @@ rustc --edition 2024 -D warnings "BASICS/01_变量绑定与可变性/01_bindings
 | 33 | 共享状态：Mutex、RwLock 与 Arc | ✅ | 2026-11-26 |
 | 34 | Send 与 Sync | ✅ | 2026-11-27 |
 | 35 | 原子类型与内存序 | ✅ | 2026-11-28 |
-| 36 | async/await 与 Future 的本质 | ⬜ | |
+| 36 | async/await 与 Future 的本质 | ✅ | 2026-11-30 |
 | 37 | 手写执行器与 Pin | ⬜ | |
 | 38 | 异步组合：join 与 select | ⬜ | |
 | 39 | 并发陷阱：死锁、竞态与取消安全 | ⬜ | |
