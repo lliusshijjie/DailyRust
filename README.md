@@ -132,7 +132,7 @@ rustc --edition 2024 -D warnings "BASICS/01_变量绑定与可变性/01_bindings
 
 | # | 主题 | 状态 | 日期 |
 |---|------|------|------|
-| 40 | unsafe 与裸指针 | ⬜ | |
+| 40 | unsafe 与裸指针 | ✅ | 2026-12-04 |
 | 41 | 内部可变性全景：Cell、RefCell、OnceCell | ⬜ | |
 | 42 | 宏入门：macro_rules! | ⬜ | |
 | 43 | 过程宏概览与 derive | ⬜ | |
