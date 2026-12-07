@@ -134,7 +134,7 @@ rustc --edition 2024 -D warnings "BASICS/01_变量绑定与可变性/01_bindings
 |---|------|------|------|
 | 40 | unsafe 与裸指针 | ✅ | 2026-12-04 |
 | 41 | 内部可变性全景：Cell、RefCell、OnceCell | ✅ | 2026-12-05 |
-| 42 | 宏入门：macro_rules! | ⬜ | |
+| 42 | 宏入门：macro_rules! | ✅ | 2026-12-07 |
 | 43 | 过程宏概览与 derive | ⬜ | |
 | 44 | PhantomData、类型状态与零大小类型 | ⬜ | |
 | 45 | trait 进阶：默认方法、sealed trait 与 blanket impl | ⬜ | |
