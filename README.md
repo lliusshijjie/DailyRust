@@ -137,6 +137,6 @@ rustc --edition 2024 -D warnings "BASICS/01_变量绑定与可变性/01_bindings
 | 42 | 宏入门：macro_rules! | ✅ | 2026-12-07 |
 | 43 | 过程宏概览与 derive | ✅ | 2026-12-08 |
 | 44 | PhantomData、类型状态与零大小类型 | ✅ | 2026-12-09 |
-| 45 | trait 进阶：默认方法、sealed trait 与 blanket impl | ⬜ | |
+| 45 | trait 进阶：默认方法、sealed trait 与 blanket impl | ✅ | 2026-12-10 |
 | 46 | 零成本抽象与性能 | ⬜ | |
 | 47 | FFI 与 #[repr(C)] | ⬜ | |
