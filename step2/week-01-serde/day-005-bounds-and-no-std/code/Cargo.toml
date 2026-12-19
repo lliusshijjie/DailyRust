@@ -1,0 +1,19 @@
+[package]
+name = "w01_day005_bounds_and_no_std"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["std"]
+alloc = ["serde_core/alloc"]
+std = ["serde_core/std", "dep:serde", "serde/std", "dep:serde_json"]
+
+[[bin]]
+name = "w01_day005_bounds_and_no_std"
+path = "src/main.rs"
+required-features = ["std"]
+
+[dependencies]
+serde_core = { version = "=1.0.230", default-features = false }
+serde = { version = "=1.0.230", default-features = false, features = ["derive"], optional = true }
+serde_json = { version = "=1.0.157", optional = true }
