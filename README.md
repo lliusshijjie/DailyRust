@@ -30,7 +30,7 @@ DaliyRust/
 ## 路线说明
 
 - **Step 1 · Rust 语言基础（已完成，47 / 47）**：47 节单文件示例课，覆盖所有权、trait、泛型、错误处理、并发、async、unsafe 与宏。每课包含一份 Markdown 讲解和一个可直接用 `rustc` 编译的 `.rs` 文件，保留为可独立复习的资料。从 [step1/README.md](step1/README.md) 进入。
-- **Step 2 · Rust 开源仓库源码研读（当前，0 / 56）**：8 周研读 Serde → Tokio → Rayon → Tower → redb → rustls → Wasmtime → rust-analyzer，每周 6 个机制专题加 1 个周复盘。每天交付一篇课文和一个独立 Cargo 实验，源码固定到指定 tag/提交。从 [学习说明](step2/README.md) 和 [路线图](step2/ROADMAP.md) 开始。
+- **Step 2 · Rust 开源仓库源码研读（当前，0 / 56）**：8 周研读 Serde → Tokio → Rayon → Tower → redb → rustls → Wasmtime → rust-analyzer，每周 6 个机制专题加 1 个周复盘。每天交付一篇课文和一个独立 Cargo 实验，源码固定到指定 tag/提交；构建产物全部放到仓库外，任务结束前清理二进制与构建目录。从 [学习说明](step2/README.md) 和 [路线图](step2/ROADMAP.md) 开始。
 
 ## 当前进度
 

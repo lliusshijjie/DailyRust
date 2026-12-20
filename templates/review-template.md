@@ -52,7 +52,11 @@ cd step2/week-XX-<project>/day-NNN-<topic>/code
 $env:CARGO_TARGET_DIR = Join-Path $env:TEMP "daliyrust-step2-wXX"
 cargo test --locked
 cargo run --locked
+# 结束前必须删除；上面的 cargo 命令失败时也要删
+Remove-Item -Recurse -Force $env:CARGO_TARGET_DIR
 ```
+
+> 目录清洁是硬性要求：任务结束前删除本次 `CARGO_TARGET_DIR`、临时克隆和所有二进制产物；`step2/` 内不得留下 `target/` 或二进制文件。检查命令见 `step2/README.md` 的“目录清洁（硬性）”。
 
 **不变量**：{至少两条可用测试断言的不变量}
 
@@ -117,6 +121,7 @@ cargo run --locked
 - 工具链：`rustc --version` / `cargo --version`
 - 运行过的命令：
 - 实际结果与未覆盖部分：
+- 目录清洁检查：{确认 step2/ 内无 target 目录和二进制文件；临时构建目录已删除}
 
 ## 参考资料
 

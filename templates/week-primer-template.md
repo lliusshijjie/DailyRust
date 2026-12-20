@@ -58,7 +58,7 @@ flowchart LR
 - 本篇实测工具链：`rustc --version` / `cargo --version`
 - 实验依赖与锁定方式：{精确版本；是否使用上游发布 crate；是否需要本机回环}
 - 平台限制：{Windows/Linux/容器/无}
-- 构建预算与清理：{临时 CARGO_TARGET_DIR；需要多久；何时清理}
+- 构建预算与清理：{临时 CARGO_TARGET_DIR；需要多久；任务结束前必须删除；step2 内不得留下任何二进制/构建产物}
 
 ## 5. 两条阅读路线
 
