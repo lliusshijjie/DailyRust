@@ -1,0 +1,9 @@
+[package]
+name = "w04_day028_resilient_service_lab"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tower = { version = "=0.5.3", features = ["balance", "buffer", "discover", "limit", "load", "load-shed", "ready-cache", "retry", "timeout", "util"] }
+futures-core = "=0.3.34"
+tokio = { version = "=1.54.2", features = ["rt", "sync", "time", "test-util"] }

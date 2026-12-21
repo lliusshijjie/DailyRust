@@ -1,0 +1,8 @@
+[package]
+name = "w04_day022_service_and_readiness"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tower = { version = "=0.5.3", features = ["util"] }
+tokio = { version = "=1.54.2", features = ["rt", "sync", "time", "test-util"] }
