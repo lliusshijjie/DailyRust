@@ -1,0 +1,7 @@
+[package]
+name = "w03_day015_parallel_iterator_plumbing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rayon = "=1.12.0"
