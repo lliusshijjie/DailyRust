@@ -1,0 +1,7 @@
+[package]
+name = "w05_day034_ranges_and_corruption"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+redb = "=5.0.1"
